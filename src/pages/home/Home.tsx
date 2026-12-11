@@ -64,9 +64,19 @@ function Home() {
           </h2>
 
           <p className="text-gray-300 text-sm sm:text-base">
-            Sou Desenvolvedor Full Stack JavaScript em formação pelo bootcamp
-            da Generation Brasil. Tenho experiência com React, Node, NestJS e
-            bancos SQL, focado em construir aplicações modernas e escaláveis.
+            Sou desenvolvedor em início de carreira, formado em Análise e
+            Desenvolvimento de Sistemas, com base em Java, orientação a objetos
+            e Spring Boot no back-end, e TypeScript, JavaScript e noções de
+            Angular no front-end. Tenho projetos com APIs REST documentadas,
+            validação de dados, banco de dados relacional e deploy em nuvem
+            (AWS).
+          </p>
+
+          <p className="text-gray-300 text-sm sm:text-base mt-4">
+            A formação complementar em Teste de Software/QA me dá foco em
+            qualidade: casos de teste, BDD/Gherkin e automação com Playwright.
+            Também estou me desenvolvendo em Salesforce. Trabalho com Git e
+            metodologias ágeis e busco crescer em um time multidisciplinar.
           </p>
         </div>
 
@@ -76,4 +86,4 @@ function Home() {
   );
 }
 
-export default Home;
+export default Home;

@@ -27,7 +27,7 @@ export default function Footer() {
             <FaLinkedin className="w-6 h-6 sm:w-7 sm:h-7" />
           </a>
           <a
-            href="mailto:seuemail@exemplo.com"
+            href="mailto:alesson.carlos5@gmail.com"
             className="text-gray-300 hover:text-red-400 transition"
           >
             <FaEnvelope className="w-6 h-6 sm:w-7 sm:h-7" />
