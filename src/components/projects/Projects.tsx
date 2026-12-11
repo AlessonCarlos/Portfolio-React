@@ -1,5 +1,9 @@
 import React, { useState } from "react";
-import { SiReact, SiNodedotjs, SiTailwindcss, SiTypescript } from "react-icons/si";
+import {
+    SiReact, SiNodedotjs, SiTailwindcss, SiTypescript, SiSpringboot, SiSwagger, SiPython,
+    SiFastapi, SiJavascript, SiMysql,
+} from "react-icons/si";
+import { FaJava, FaAws, FaDatabase, FaTheaterMasks } from "react-icons/fa";
 
 interface Project {
     id: number;
@@ -15,10 +19,47 @@ const techIcons: Record<string, React.ReactElement> = {
     Node: React.createElement(SiNodedotjs, { className: "text-green-400 w-6 h-6" }),
     Tailwind: React.createElement(SiTailwindcss, { className: "text-sky-400 w-6 h-6" }),
     TypeScript: React.createElement(SiTypescript, { className: "text-blue-600 w-6 h-6" }),
+    Java: React.createElement(FaJava, { className: "text-orange-500 w-6 h-6" }),
+    "Spring Boot": React.createElement(SiSpringboot, { className: "text-green-500 w-6 h-6" }),
+    Swagger: React.createElement(SiSwagger, { className: "text-lime-400 w-6 h-6" }),
+    H2: React.createElement(FaDatabase, { className: "text-slate-300 w-6 h-6" }),
+    Playwright: React.createElement(FaTheaterMasks, { className: "text-green-500 w-6 h-6" }),
+    Python: React.createElement(SiPython, { className: "text-yellow-300 w-6 h-6" }),
+    FastAPI: React.createElement(SiFastapi, { className: "text-teal-400 w-6 h-6" }),
+    JavaScript: React.createElement(SiJavascript, { className: "text-yellow-400 w-6 h-6" }),
+    MySQL: React.createElement(SiMysql, { className: "text-blue-500 w-6 h-6" }),
+    AWS: React.createElement(FaAws, { className: "text-orange-400 w-6 h-6" }),
 };
 
 function Projects() {
     const [projects] = useState<Project[]>([
+        {
+            id: 4,
+            name: "Oficina API",
+            description:
+                "API REST para gestão de clientes de uma oficina mecânica, com CRUD completo, DTOs, validação de CPF e e-mail, CPF mascarado (LGPD) e documentação interativa via Swagger.",
+            liveUrl: "",
+            url: "https://github.com/AlessonCarlos/OficinaApi",
+            techs: ["Java", "Spring Boot", "Swagger", "H2"],
+        },
+        {
+            id: 5,
+            name: "Automação de testes E2E",
+            description:
+                "20 testes automatizados em sites de treino (SauceDemo e outros), com Page Objects e refatoração de localizadores.",
+            liveUrl: "",
+            url: "https://github.com/AlessonCarlos/atividadeplaywright-",
+            techs: ["Playwright", "TypeScript"],
+        },
+        {
+            id: 6,
+            name: "Delegacia Interativa 5.0",
+            description:
+                "Plataforma de atendimento digital com chatbot de IA, geolocalização e gestão de ocorrências. Deploy na AWS (EC2, S3, CloudFront, RDS) com MySQL normalizado (3FN).",
+            liveUrl: "",
+            url: "",
+            techs: ["Python", "FastAPI", "JavaScript", "MySQL", "AWS"],
+        },
         {
             id: 1,
             name: "ConectaCRM",
